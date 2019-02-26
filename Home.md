@@ -1,1 +1,1 @@
-Welcome to the gp-pxf-dev wiki! BY: MOHAMMED ISRAIL
+Welcome to the gp-pxf-dev wiki
